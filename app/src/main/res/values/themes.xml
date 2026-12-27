@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.CricketWorld" parent="Theme.MaterialComponents.Light" />
+</resources>
